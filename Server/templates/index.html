@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Video Upload Server</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Video Upload Server</h1>
+        <p>Welcome! Cameras can upload video files using the /upload endpoint.</p>
+
+        <h2>Test Upload</h2>
+        <form action="/upload" method="POST" enctype="multipart/form-data">
+            <label for="camera">Camera Name:</label>
+            <input type="text" name="camera" id="camera" placeholder="Axis203" required>
+            <br><br>
+            <input type="file" name="file" required>
+            <br><br>
+            <button type="submit">Upload</button>
+            <br><br>
+            <p>Note: using curl request use the following command:<br>
+            curl -X POST -F "file=@video.mp4" -F "camera=Axis203" http://ServerIP:5000/upload </p>
+        </form>
+    </div>
+</body>
+</html>
