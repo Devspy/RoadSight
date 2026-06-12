@@ -1,0 +1,4 @@
+Server API 
+http://serverIP:5000/cameras //give the all camera list for online and offline
+http://serverIP:5000/camera/<camera_id>  //get the camera streaming link
+http://serverIP:5000/health //get the sever and engine health
